@@ -1,0 +1,13 @@
+﻿order_id,region,category,product_name,units_sold,unit_price,total_sales,profit,channel
+ORD-101,North,Electronics,Wireless Mouse,45,25,1125,315,Online
+ORD-102,North,Electronics,Mechanical Keyboard,20,80,1600,480,Store
+ORD-103,South,Office Supplies,Desk Lamp,35,30,1050,280,Online
+ORD-104,South,Furniture,Office Chair,12,180,2160,540,Store
+ORD-105,East,Electronics,USB-C Hub,50,35,1750,525,Online
+ORD-106,East,Office Supplies,Ergonomic Notebook,80,12,960,320,Store
+ORD-107,West,Furniture,Standing Desk,8,350,2800,700,Store
+ORD-108,West,Electronics,Webcam HD,28,60,1680,420,Online
+ORD-109,North,Office Supplies,Gel Pen Pack,120,8,960,360,Online
+ORD-110,South,Electronics,Portable Monitor,15,190,2850,675,Store
+ORD-111,East,Furniture,Bookshelf,10,140,1400,350,Online
+ORD-112,West,Office Supplies,Desk Organizer,40,22,880,240,Store

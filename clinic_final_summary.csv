@@ -1,0 +1,5 @@
+﻿clinic_key,clinic_name,city,total_appts,completed,no_shows,cancelled,expected_show_denom,avg_wait_mins,median_wait_mins,no_show_rate_pct,utilization_rate_pct
+1,Fairfax Primary Care,Fairfax,857,604,93,122,697,20.2,14.0,13.34,70.48
+2,Reston Specialty Clinic,Reston,863,613,103,112,716,20.2,16.0,14.39,71.03
+3,Arlington Walk-In & Care,Arlington,854,632,100,82,732,19.2,15.0,13.66,74.0
+4,Alexandria Family Health,Alexandria,926,651,122,118,773,20.1,15.0,15.78,70.3
